@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <!-- Black background -->
+  <rect width="300" height="300" fill="#000000"/>
+
+  <!-- Outer white border -->
+  <rect x="36" y="36" width="228" height="228" rx="4" fill="none" stroke="#ffffff" stroke-width="10"/>
+
+  <!-- Inner white border -->
+  <rect x="56" y="56" width="188" height="188" fill="none" stroke="#ffffff" stroke-width="8"/>
+
+  <!-- 3x3 Grid inner dividers -->
+  <line x1="118.67" y1="56" x2="118.67" y2="244" stroke="#ffffff" stroke-width="8"/>
+  <line x1="181.33" y1="56" x2="181.33" y2="244" stroke="#ffffff" stroke-width="8"/>
+  <line x1="56" y1="118.67" x2="244" y2="118.67" stroke="#ffffff" stroke-width="8"/>
+  <line x1="56" y1="181.33" x2="244" y2="181.33" stroke="#ffffff" stroke-width="8"/>
+
+  <!-- Top-Left Cell: "4" -->
+  <path fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"
+        d="M 76,73 L 76,91 L 101,91 M 93,81 L 93,106"/>
+
+  <!-- Top-Right Cell: "3" -->
+  <path fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"
+        d="M 199,74 L 222,74 L 222,89 L 204,89 M 222,89 L 222,104 L 199,104"/>
+
+  <!-- Center Cell: "5" -->
+  <path fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"
+        d="M 161,137 L 139,137 L 139,151 L 156,151 Q 162,151 162,158 L 162,160 Q 162,167 155,167 L 139,167"/>
+
+  <!-- Middle-Right Cell: Two small dots -->
+  <rect x="197" y="135" width="7" height="7" fill="#ffffff"/>
+  <rect x="218" y="148" width="7" height="7" fill="#ffffff"/>
+
+  <!-- Bottom-Left Cell: One small dot -->
+  <rect x="73" y="198" width="7" height="7" fill="#ffffff"/>
+
+  <!-- Bottom-Right Cell: "7" -->
+  <path fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"
+        d="M 199,199 L 223,199 L 210,227"/>
+</svg>
